@@ -1,0 +1,23 @@
+.header{
+    background-image: url(land-o-lakes-inc-SLgCDEqHav4-unsplash.jpg);
+    color: rgb(42, 218, 194);
+    text-align: center;
+   background-size: cover;
+    font-size: 50px;
+    width: 100%;
+    height: 500px;
+    font-weight:bolder;
+    padding-top: 70px;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+nav{
+    text-align: right;
+    padding-right: 20px;
+    word-spacing: 20px;
+    font-size: 20px;
+}
+.hero{
+    background-color: bisque;
+    padding: 20px;
+}
